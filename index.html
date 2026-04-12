@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alex Rivera — Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#hero" class="nav-logo">AR.</a>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-tag fade-up delay-1">AVAILABLE FOR WORK</div>
+    <h1 class="fade-up delay-2">
+      Neel<br>
+      <span class="line2">Patel</span><br>
+      <span class="highlight">Builds</span>
+    </h1>
+    <p class="hero-desc fade-up delay-3">
+      Full-stack developer crafting clean, performant web applications.
+      I turn complex problems into elegant digital experiences.
+    </p>
+    <div class="hero-cta fade-up delay-4">
+      <a href="#projects" class="btn btn-primary">View my work →</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+    <div class="status fade-up delay-5">
+      <span class="dot"></span>
+      Currently based in Nashville, TN
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div>
+      <div class="section-label">// about me</div>
+      <h2>Passionate about the web.</h2>
+      <p class="about-text">
+        I'm a full-stack developer with 2+ years of experience building
+        web applications that are fast, accessible, and enjoyable to use.
+      </p>
+      <p class="about-text">
+        I love working across the whole stack — from designing a clean UI
+        to architecting the backend that powers it.
+      </p>
+      <br>
+      <a href="#contact" class="btn btn-ghost" style="display:inline-flex; margin-top: 8px;">Let's talk →</a>
+    </div>
+    <div>
+      <div class="section-label">// skills & tools</div>
+      <div class="skills-grid">
+        <div class="skill-item">JavaScript <span>ES6+, TypeScript</span></div>
+        <div class="skill-item">React <span>Next.js, Hooks</span></div>
+        <div class="skill-item">Node.js <span>Express, REST APIs</span></div>
+        <div class="skill-item">Python <span>Flask, scripting</span></div>
+        <div class="skill-item">SQL <span>PostgreSQL, MySQL</span></div>
+        <div class="skill-item">Git <span>GitHub, version control</span></div>
+        <div class="skill-item">CSS <span>Tailwind, animations</span></div>
+        <div class="skill-item">GCP <span>Cloud Storage, hosting</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects">
+    <div class="projects-header">
+      <div>
+        <div class="section-label">// projects</div>
+        <h2>Things I've built.</h2>
+      </div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card" onclick="openModal('ShopFlow', 'A full-stack e-commerce app with cart management, user auth, and Stripe payments. Built with React and Node.js.', ['React','Node.js','Stripe','PostgreSQL'], '#')">
+        <div class="project-top">
+          <div class="project-icon">🛒</div>
+          <div class="project-arrow">↗</div>
+        </div>
+        <div class="project-title">ShopFlow</div>
+        <p class="project-desc">A full-stack e-commerce app with cart management, user auth, and Stripe payments. Built with React and Node.js.</p>
+        <div class="project-tags">
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Stripe</span>
+          <span class="tag">PostgreSQL</span>
+        </div>
+      </div>
+
+      <div class="project-card" onclick="openModal('DataBoard', 'An analytics dashboard that visualizes real-time data from APIs. Features custom charts and CSV export.', ['TypeScript','D3.js','REST API'], '#')">
+        <div class="project-top">
+          <div class="project-icon">📊</div>
+          <div class="project-arrow">↗</div>
+        </div>
+        <div class="project-title">DataBoard</div>
+        <p class="project-desc">An analytics dashboard that visualizes real-time data from APIs. Features custom charts and CSV export.</p>
+        <div class="project-tags">
+          <span class="tag">TypeScript</span>
+          <span class="tag">D3.js</span>
+          <span class="tag">REST API</span>
+        </div>
+      </div>
+
+      <div class="project-card" onclick="openModal('ChatSpace', 'A real-time chat application with rooms, direct messages, and file sharing using WebSockets.', ['Socket.io','React','Express'], '#')">
+        <div class="project-top">
+          <div class="project-icon">💬</div>
+          <div class="project-arrow">↗</div>
+        </div>
+        <div class="project-title">ChatSpace</div>
+        <p class="project-desc">A real-time chat application with rooms, direct messages, and file sharing using WebSockets.</p>
+        <div class="project-tags">
+          <span class="tag">Socket.io</span>
+          <span class="tag">React</span>
+          <span class="tag">Express</span>
+        </div>
+      </div>
+
+      <div class="project-card" onclick="openModal('This Portfolio', 'My personal portfolio — built with pure HTML, CSS, and JavaScript. Hosted on Google Cloud Storage.', ['HTML','CSS','JavaScript','GCP'], '#')">
+        <div class="project-top">
+          <div class="project-icon">🌐</div>
+          <div class="project-arrow">↗</div>
+        </div>
+        <div class="project-title">This Portfolio</div>
+        <p class="project-desc">My personal portfolio — built with pure HTML, CSS, and JavaScript. Hosted on Github Pages.</p>
+        <div class="project-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="section-label">// contact</div>
+    <h2>Let's work together.</h2>
+    <p class="contact-sub">
+      I'm always open to new opportunities, collaborations, or just a good
+      conversation about tech. Drop me a message!
+    </p>
+    <div class="contact-links">
+      <button class="btn btn-primary" onclick="copyEmail()">neel@example.com</button>
+      <a href="https://github.com" target="_blank" class="btn btn-ghost">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" class="btn btn-ghost">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2026 Neel Patel </span>
+    <span>Built with HTML · Hosted on Github Pages</span>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div id="modal-overlay" onclick="closeModal(event)">
+    <div id="modal-box">
+      <button id="modal-close" onclick="closeModalDirect()">✕</button>
+      <div id="modal-title"></div>
+      <p id="modal-desc"></p>
+      <div id="modal-tags"></div>
+      <a id="modal-link" href="#" target="_blank" class="btn btn-primary" style="width:100%; justify-content:center; margin-top: 8px;">
+        View project →
+      </a>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
